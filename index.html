@@ -1,288 +1,321 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- ✏️ CAMBIA: tu nombre en la descripción y en el título de la pestaña -->
-  <meta name="description" content="Professional portfolio of Alex Rivera, Senior at Programa ¡Supérate!">
-  <title>Alex Rivera | Portfolio</title>
-  <!-- Fuentes de Google Fonts. Puedes cambiarlas en fonts.google.com -->
+  <meta name="description" content="Portafolio digital de Kairos Pérez — Saneamiento y Ambiente, Análisis de Datos e Innovación Sostenible.">
+  <title>Kairos Pérez | Portafolio Digital</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- =============================================================
-       PLANTILLA · THE FIFTH STAR · SENIORS 2026
-       Busca los comentarios que dicen ✏️ CAMBIA y reemplaza
-       el texto de ejemplo por tu información real, en inglés.
-       Todo lo que ves de "Alex Rivera" es un EJEMPLO.
-       ============================================================= -->
-
   <header>
-    <nav class="contenedor" aria-label="Sections">
-      <!-- ✏️ CAMBIA: tu nombre -->
-      <a href="#home" class="logo">Alex<span>.</span></a>
-      <button id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
-      <!-- El menú: cada enlace lleva al id de una sección. No lo cambies. -->
+    <nav class="contenedor" aria-label="Secciones del portafolio">
+      <a href="#inicio" class="logo">Kairos<span>.</span></a>
+      <button id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
       <ul id="menu">
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#journey">My Journey</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#python">Python Projects</a></li>
-        <li><a href="#web">Web Development</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#trayectoria">Trayectoria ¡Supérate!</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#certificaciones">Certificaciones</a></li>
+        <li><a href="#proyectos-python">Proyectos y Datos</a></li>
+        <li><a href="#desarrollo-web">Desarrollo Web</a></li>
         <li><a href="#expotech">Expo Tech</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#logros">Logros y Valores</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <!-- ================= 1. HOME ================= -->
-    <section id="home">
-      <div class="contenedor home">
-        <!-- ✏️ CAMBIA: guarda tu foto en img/profile.jpg y usa esta línea:
-             <img class="foto" src="img/profile.jpg" alt="Photo of Alex Rivera">
-             Si no tienes foto autorizada, deja tus iniciales en el círculo. -->
-        <div class="foto" role="img" aria-label="Initials of Alex Rivera">AR</div>
-        <div>
-          <p class="estrellas" aria-label="Five stars">★ ★ ★ ★ ★</p>
-          <p class="etiqueta">The Fifth Star · Seniors 2026</p>
-          <!-- ✏️ CAMBIA: tu nombre y tu aspiración profesional -->
-          <h1>Alex Rivera</h1>
-          <p class="rol">Future Software Developer · Senior at Programa ¡Supérate!</p>
-          <div class="botones">
-            <a class="btn" href="#python">See my projects</a>
-            <!-- ✏️ CAMBIA: tu usuario de GitHub y de LinkedIn -->
-            <a class="btn borde" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn borde" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+    <!-- 1. INICIO -->
+    <section id="inicio">
+      <div class="contenedor">
+        <div class="tarjeta-portada">
+          <div class="copa-arboles" aria-hidden="true"></div>
+          <div class="cuerpo-portada">
+            <img class="foto" src="img/imgprofile1.jpg" alt="Fotografía de Kairos Pérez">
+            <div>
+              <p class="etiqueta">The Fifth Star · Seniors 2026</p>
+              <h1>Kairos Pérez</h1>
+              <p class="rol">Saneamiento y Ambiente (UTP) · Análisis de Datos · Becario ¡Supérate! JUPÁ</p>
+              <div class="botones">
+                <a class="btn" href="#sobre-mi">Sobre mí</a>
+                <a class="btn bosque" href="#proyectos-python">Experiencia y Proyectos</a>
+                <a class="btn hoja" href="https://www.linkedin.com/in/kairos-pérez" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="btn borde" href="https://github.com/Kiritos-com" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= 2. ABOUT ME ================= -->
-    <section id="about">
+    <!-- 2. SOBRE MÍ -->
+    <section id="sobre-mi">
       <div class="contenedor">
-        <p class="etiqueta">About Me</p>
-        <!-- ✏️ CAMBIA: un título que te describa -->
-        <h2>I like solving problems with code</h2>
+        <p class="etiqueta">Sobre mí</p>
+        <h2>Innovación sostenible, datos y liderazgo comunitario</h2>
         <div class="texto">
-          <!-- ✏️ CAMBIA: 3 o 4 líneas sobre ti: intereses, fortalezas y qué quieres estudiar -->
-          <p>I am a senior student at Programa ¡Supérate! in Panama. I enjoy programming in Python and building websites, and I like working with data to understand real problems in my community.</p>
-          <p>My strengths are teamwork and learning new tools quickly.</p>
-          <p><strong>My goal:</strong> to study Systems Engineering and work as a software developer.</p>
+          <p>Soy egresado del Bachillerato en Ciencias del Instituto Fermín Naudeau, becario del Programa Empresarial ¡Supérate! JUPÁ y futuro estudiante de la Licenciatura en Saneamiento y Ambiente en la Universidad Tecnológica de Panamá (UTP).</p>
+          <p>Cuento con certificación MOS: Excel Expert, dominio bilingüe en español e inglés (TOEIC) y experiencia práctica en estudios de impacto ambiental, monitoreo de plantas solares y análisis de datos abiertos en Power BI.</p>
+          <p>Me motivan la empatía, la creatividad y la resiliencia para convertir retos reales de mi comunidad y del medio ambiente en soluciones prácticas.</p>
         </div>
       </div>
     </section>
 
-    <!-- ================= 3. MY ¡SUPÉRATE! JOURNEY ================= -->
-    <section id="journey">
+    <!-- 3. MI TRAYECTORIA EN ¡SUPÉRATE! -->
+    <section id="trayectoria">
       <div class="contenedor">
-        <p class="etiqueta">My ¡Supérate! Journey</p>
-        <h2>Three years, three stages</h2>
+        <p class="etiqueta">Mi Trayectoria ¡Supérate!</p>
+        <h2>Tres años de crecimiento en ¡Supérate! JUPÁ</h2>
         <div class="linea">
-          <!-- ✏️ CAMBIA: qué aprendiste y construiste en cada año -->
           <article class="puesto">
-            <p class="fecha">2024 · 10th grade</p>
-            <h3>Freshman</h3>
-            <ul><li>I learned office tools and wrote my first programs.</li></ul>
-          </article>
-          <article class="puesto">
-            <p class="fecha">2025 · 11th grade</p>
-            <h3>Junior</h3>
-            <ul><li>I practiced with simulators and built my first web pages.</li></ul>
-          </article>
-          <article class="puesto">
-            <p class="fecha">2026 · 12th grade</p>
-            <h3>Senior</h3>
+            <p class="fecha">2024 · Décimo grado</p>
+            <h3>Etapa Inicial</h3>
             <ul>
-              <li>I programmed in Python and used AI in Databricks.</li>
-              <li>I analyzed real data with Power BI.</li>
-              <li>I presented my project at Expo Tech.</li>
+              <li>Fortalecí bases en inglés, ofimática, comunicación y trabajo colaborativo.</li>
+            </ul>
+          </article>
+          <article class="puesto">
+            <p class="fecha">2025 · Undécimo grado</p>
+            <h3>Consolidación y Certificación</h3>
+            <ul>
+              <li>Presenté la certificación TOEIC (Speaking &amp; Writing) y profundicé en pensamiento analítico y proyectos en equipo.</li>
+            </ul>
+          </article>
+          <article class="puesto">
+            <p class="fecha">2026 · Duodécimo grado (Seniors)</p>
+            <h3>Liderazgo, Excel Experto y Expo Tech</h3>
+            <ul>
+              <li>Obtuve la certificación MOS: Excel Expert (Microsoft 365) y analicé datos reales con Power BI.</li>
+              <li>Gané Medalla de Plata Nacional en ¡Supérate! ExpoTech 2026 con Doppy y realicé pasantía en RETIUM Group.</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 4. TECHNICAL SKILLS ================= -->
-    <section id="skills">
+    <!-- 4. HABILIDADES TÉCNICAS -->
+    <section id="habilidades">
       <div class="contenedor">
-        <p class="etiqueta">Technical Skills</p>
-        <h2>What I work with</h2>
-        <!-- ✏️ CAMBIA: pon SOLO lo que de verdad sabes usar. Cada <li> es una etiqueta. -->
+        <p class="etiqueta">Habilidades Técnicas</p>
+        <h2>Herramientas y competencias</h2>
         <div class="grupos">
           <div>
-            <h3>Programming</h3>
-            <ul class="chips"><li>Python</li><li>Object-Oriented Programming</li></ul>
+            <h3>Análisis de Datos y Ofimática</h3>
+            <ul class="chips">
+              <li>Excel Experto (MO-211)</li>
+              <li>Power BI</li>
+              <li>Power Query</li>
+              <li>DAX</li>
+              <li>Google Workspace</li>
+            </ul>
           </div>
           <div>
-            <h3>Web Development</h3>
-            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li></ul>
+            <h3>Prototipado, Sensores y Web</h3>
+            <ul class="chips">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Python (Fundamentos)</li>
+              <li>Arduino Nano</li>
+              <li>Sensores Ambientales</li>
+            </ul>
           </div>
           <div>
-            <h3>Data Analysis</h3>
-            <ul class="chips"><li>Excel</li><li>Power BI</li><li>DAX</li></ul>
-          </div>
-          <div>
-            <h3>Soft Skills</h3>
-            <ul class="chips"><li>Teamwork</li><li>Public speaking</li><li>Responsibility</li></ul>
+            <h3>Diseño y Comunicación</h3>
+            <ul class="chips">
+              <li>UI/UX</li>
+              <li>Canva Pro</li>
+              <li>Identidad de Marca</li>
+              <li>Liderazgo</li>
+              <li>Oratoria y Debate</li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= 5. CERTIFICATIONS ================= -->
-    <section id="certifications">
+    <!-- 5. CERTIFICACIONES -->
+    <section id="certificaciones">
       <div class="contenedor">
-        <p class="etiqueta">Certifications</p>
-        <h2>Certifications</h2>
+        <p class="etiqueta">Certificaciones</p>
+        <h2>Credenciales y formación complementaria</h2>
         <div class="rejilla">
-          <!-- ✏️ CAMBIA: una tarjeta por certificación.
-               Guarda la insignia en img/certifications/ y cambia el <div class="insignia"> por:
-               <img class="insignia" src="img/certifications/mo-211.png" alt="Excel Expert badge">
-               Copia el enlace de verificación desde Credly o Microsoft Learn. -->
           <article class="card cert">
-            <div class="insignia" aria-hidden="true">Badge</div>
+            <div class="insignia-badge">MO-211</div>
             <div>
-              <h3>Microsoft Excel Expert (MO-211)</h3>
-              <p class="entidad">Microsoft · 2026</p>
-              <a class="enlace" href="#" target="_blank" rel="noopener">Verify credential ↗</a>
+              <h3>MOS: Excel Expert (Microsoft 365)</h3>
+              <p class="entidad">Certiport · Mayo 2026</p>
+            </div>
+          </article>
+          <article class="card cert">
+            <div class="insignia-badge">TOEIC</div>
+            <div>
+              <h3>Certificación TOEIC (Speaking &amp; Writing)</h3>
+              <p class="entidad">ETS / Programa ¡Supérate! JUPÁ · Noviembre 2025</p>
+            </div>
+          </article>
+          <article class="card cert">
+            <div class="insignia-badge">UNDP</div>
+            <div>
+              <h3>Curso de Restauración de Ecosistemas</h3>
+              <p class="entidad">UNDP Learning for Nature · 2026</p>
+            </div>
+          </article>
+          <article class="card cert">
+            <div class="insignia-badge">AI / MIT</div>
+            <div>
+              <h3>Innova Nation Bootcamp 2026</h3>
+              <p class="entidad">MIT e Innova Nation · 2026</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 6. PYTHON PROJECTS ================= -->
-    <section id="python">
+    <!-- 6. PROYECTOS DE PROGRAMACIÓN Y DATOS -->
+    <section id="proyectos-python">
       <div class="contenedor">
-        <p class="etiqueta">Python Projects</p>
-        <h2>Programming and Data Analysis</h2>
+        <p class="etiqueta">Proyectos de Programación y Datos</p>
+        <h2>Análisis de datos, automatización e investigación</h2>
         <div class="rejilla">
-          <!-- ✏️ CAMBIA: una tarjeta (<article>) por proyecto. Copia y pega la tarjeta para agregar otro.
-               Guarda la captura en img/projects/ y cambia el <div class="captura vacia"> por:
-               <img class="captura" src="img/projects/nombre.png" alt="Screenshot of ..."> -->
           <article class="card">
-            <div class="captura vacia">Project screenshot</div>
-            <p class="tipo">Python · 2026</p>
-            <h3>Student Grades Manager</h3>
-            <p><strong>Problem:</strong> teachers spend a lot of time calculating averages by hand.</p>
-            <p><strong>Solution:</strong> a Python program with classes that saves grades and calculates averages.</p>
-            <p class="yo"><strong>My contribution:</strong> I programmed the Student and Course classes and the menu.</p>
-            <p><strong>What I learned:</strong> how to organize code with object-oriented programming.</p>
-            <p class="tags">Python · OOP</p>
+            <p class="tipo">Análisis de Datos · 2026</p>
+            <h3>Ayudas Sociales de la Alcaldía de Panamá</h3>
+            <p><strong>Contexto:</strong> análisis de entregas de ayuda social (febrero a septiembre de 2026) a partir de datos abiertos.</p>
+            <p class="yo"><strong>Mi aporte:</strong> consolidé y limpié los registros en Power Query (211 registros, 1,291 beneficiarios en 28 corregimientos), creé medidas DAX y construí dashboard y mapa.</p>
+            <p class="tags">Power BI · Power Query · DAX · Datos Abiertos</p>
             <div class="acciones">
-              <!-- ✏️ CAMBIA: enlace al repositorio del proyecto -->
-              <a class="mini borde" href="https://github.com/your-username/project-name" target="_blank" rel="noopener">GitHub</a>
+              <a class="mini borde" href="https://github.com/Kiritos-com" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
 
           <article class="card">
-            <div class="captura vacia">Project screenshot</div>
-            <p class="tipo">Data analysis · 2026</p>
-            <h3>Social Aid in Panama City</h3>
-            <p><strong>Problem:</strong> where does the social aid of the Mayor's Office of Panama go?</p>
-            <p><strong>Solution:</strong> a Power BI dashboard with a map, built with real open data.</p>
-            <p class="yo"><strong>My contribution:</strong> I cleaned six Excel files, created DAX measures and designed the map page.</p>
-            <p><strong>What I learned:</strong> real data always needs cleaning before it can be analyzed.</p>
-            <p class="tags">Power BI · Power Query · DAX</p>
+            <p class="tipo">Energía Solar y Ambiente · 2026</p>
+            <h3>Pasantía Técnica y Administrativa — RETIUM Group</h3>
+            <p><strong>Contexto:</strong> pasantía de cinco días apoyando estudios de impacto ambiental y seguimiento de plantas solares.</p>
+            <p class="yo"><strong>Mi aporte:</strong> apoyé levantamiento en campo, documentación técnica, organización de datos y operación de software de monitoreo solar.</p>
+            <p class="tags">Impacto Ambiental · Energía Solar · Datos</p>
             <div class="acciones">
-              <a class="mini borde" href="https://github.com/your-username/project-name" target="_blank" rel="noopener">GitHub</a>
+              <a class="mini borde" href="https://github.com/Kiritos-com" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tipo">Hardware y Sostenibilidad · 2026</p>
+            <h3>F.L.O.R.A. — Sistema Hidropónico Solar</h3>
+            <p><strong>Contexto:</strong> prototipo de riego automatizado alimentado con energía solar para optimizar el uso del agua.</p>
+            <p class="yo"><strong>Mi aporte:</strong> cocreador y desarrollador del prototipo con Arduino Nano, sensores de humedad, módulo relé y bomba de 6V.</p>
+            <p class="tags">Arduino Nano · Sensores · Energía Solar</p>
+            <div class="acciones">
+              <a class="mini borde" href="https://github.com/Kiritos-com" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 7. WEB DEVELOPMENT ================= -->
-    <section id="web">
+    <!-- 7. DESARROLLO WEB Y DISEÑO -->
+    <section id="desarrollo-web">
       <div class="contenedor">
-        <p class="etiqueta">Web Development</p>
-        <h2>Web Projects</h2>
+        <p class="etiqueta">Desarrollo Web y Diseño</p>
+        <h2>Prototipos digitales y economía circular</h2>
         <div class="rejilla">
-          <!-- ✏️ CAMBIA: tus proyectos con HTML, CSS, JavaScript o Supabase -->
           <article class="card">
-            <div class="captura vacia">Project screenshot</div>
-            <p class="tipo">Website · 2025</p>
-            <h3>Community Library</h3>
-            <p><strong>Problem:</strong> our community library kept its book list on paper.</p>
-            <p><strong>Solution:</strong> a web page connected to Supabase to search and register books.</p>
-            <p class="yo"><strong>My contribution:</strong> I designed the database and programmed the search page.</p>
-            <p><strong>What I learned:</strong> how a website connects to a database.</p>
-            <p class="tags">HTML · CSS · JavaScript · Supabase</p>
+            <p class="tipo">Diseño UI/UX y Plataforma Web · 2024 – 2026</p>
+            <h3>Doppy — Salud Veterinaria Digital</h3>
+            <p><strong>Contexto:</strong> plataforma digital enfocada en conectar a dueños de mascotas con servicios veterinarios en Panamá.</p>
+            <p class="yo"><strong>Mi aporte:</strong> líder de diseño, UI/UX y marketing; construí identidad visual, prototipos de interfaz y estrategia de presentación.</p>
+            <p class="tags">UI/UX · Diseño Web · Identidad Visual · Canva Pro</p>
             <div class="acciones">
-              <!-- ✏️ CAMBIA: "Live demo" solo si el proyecto está publicado -->
-              <a class="mini" href="#" target="_blank" rel="noopener">Live demo</a>
-              <a class="mini borde" href="https://github.com/your-username/project-name" target="_blank" rel="noopener">GitHub</a>
+              <a class="mini borde" href="https://github.com/Kiritos-com" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tipo">Innovación e IA · 2026</p>
+            <h3>Threada — Economía Circular Textil</h3>
+            <p><strong>Contexto:</strong> concepto desarrollado en Innova Nation Bootcamp 2026 para reutilizar residuos textiles.</p>
+            <p class="yo"><strong>Mi aporte:</strong> cocreador del concepto aplicando Design Thinking y fundamentos de inteligencia artificial.</p>
+            <p class="tags">Design Thinking · IA · Sostenibilidad</p>
+            <div class="acciones">
+              <a class="mini borde" href="https://github.com/Kiritos-com" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 8. EXPO TECH ================= -->
+    <!-- 8. EXPO TECH -->
     <section id="expotech">
       <div class="contenedor">
         <p class="etiqueta">Expo Tech</p>
-        <h2>Expo Tech</h2>
-        <!-- ✏️ CAMBIA: tu proyecto de Expo Tech. Pide permiso antes de publicar fotos donde salgan compañeros. -->
-        <article class="card" style="max-width: 70ch;">
-          <div class="captura vacia">Expo Tech photo</div>
-          <h3>Smart Recycling Bin</h3>
-          <p><strong>Problem:</strong> students at our center did not separate their waste.</p>
-          <p><strong>Solution:</strong> a prototype that shows on a screen which bin each item goes in.</p>
-          <p><strong>My role:</strong> programmer. I wrote the code for the screen and explained the project to the judges.</p>
-          <p><strong>Technologies:</strong> Python, HTML, CSS.</p>
-          <p><strong>What I learned:</strong> to explain a technical idea in simple words.</p>
+        <h2>Medalla de Plata Nacional — ¡Supérate! ExpoTech 2026</h2>
+        <article class="card" style="max-width: 72ch;">
+          <p class="tipo">Reconocimiento Nacional · 2026</p>
+          <h3>Doppy en ¡Supérate! ExpoTech 2026</h3>
+          <p><strong>Proyecto:</strong> plataforma digital veterinaria desarrollada durante tres años en equipo.</p>
+          <p class="yo"><strong>Mi rol y experiencia:</strong> lideré el diseño UI/UX, identidad visual y marketing, y presenté la propuesta ante el jurado obteniendo la Medalla de Plata Nacional.</p>
+          <p class="tags">¡Supérate! ExpoTech 2026 · Medalla de Plata · Trabajo en Equipo</p>
         </article>
       </div>
     </section>
 
-    <!-- ================= 9. ACHIEVEMENTS ================= -->
-    <section id="achievements">
+    <!-- 9. LOGROS Y VALORES -->
+    <section id="logros">
       <div class="contenedor">
-        <p class="etiqueta">Achievements</p>
-        <h2>Achievements and Values in Action</h2>
-        <!-- ✏️ CAMBIA: insignias, reconocimientos, capacitaciones o servicio comunitario.
-             Cuenta una experiencia real en 2 o 3 líneas. -->
+        <p class="etiqueta">Logros y Valores</p>
+        <h2>Liderazgo, servicio comunitario y valores en acción</h2>
         <div class="historias">
           <div class="historia">
-            <h3>Peer tutor</h3>
-            <p>I helped two classmates with Python before the final exam. Explaining the code to them helped me understand it better.</p>
+            <h3>Servicio comunitario y saneamiento ambiental</h3>
+            <p>Participé como director de programa y voluntario en Momentos Dulces en Familia (Parque Omar), limpiezas de playas con ¡Supérate! JUPÁ y logística del Global Leadership Summit (GLS Panamá).</p>
           </div>
           <div class="historia">
-            <h3>Community clean-up day</h3>
-            <p>I volunteered with my ¡Supérate! group to clean a park in my neighborhood.</p>
+            <h3>Oratoria y debate académico</h3>
+            <p>Me desempeñé como director de oratoria y debatiente en el Instituto Fermín Naudeau y Olipace Panamá, promoviendo la comunicación clara y el pensamiento crítico.</p>
+          </div>
+          <div class="historia">
+            <h3>Admisión universitaria en Saneamiento y Ambiente</h3>
+            <p>Fui admitido en la Licenciatura en Saneamiento y Ambiente de la Universidad Tecnológica de Panamá (UTP) para continuar uniendo ciencia, tecnología y cuidado ambiental.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= 10. CONTACT ================= -->
-    <section id="contact">
+    <!-- 10. CV Y CONTACTO -->
+    <section id="cv">
       <div class="contenedor">
-        <p class="etiqueta">Contact</p>
-        <h2>Let's connect</h2>
-        <!-- ✏️ CAMBIA: solo correo profesional y enlaces.
-             NUNCA pongas tu cédula, dirección, teléfono ni fecha de nacimiento. -->
+        <p class="etiqueta">Currículum Vitae</p>
+        <h2>Descarga mi CV en PDF</h2>
+        <p class="texto">Currículum actualizado en español (una página), sin datos sensibles y listo para revisar.</p>
+        <div class="botones">
+          <a class="btn bosque" href="docs/CV.pdf" download="resume_kairos_perez.pdf">Descargar CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="contenedor">
+        <p class="etiqueta">Contacto</p>
+        <h2>Canales de contacto</h2>
         <div class="contacto">
-          <div class="dato"><span>Email</span><span>alex.rivera.dev@example.com</span></div>
-          <div class="dato"><span>GitHub</span><a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username ↗</a></div>
-          <div class="dato"><span>LinkedIn</span><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username ↗</a></div>
-          <div class="dato"><span>Location</span><span>Panama</span></div>
+          <div class="dato"><span>Correo</span><a href="mailto:kaipp315@gmail.com">kaipp315@gmail.com</a></div>
+          <div class="dato"><span>GitHub</span><a href="https://github.com/Kiritos-com" target="_blank" rel="noopener">github.com/Kiritos-com ↗</a></div>
+          <div class="dato"><span>LinkedIn</span><a href="https://www.linkedin.com/in/kairos-pérez" target="_blank" rel="noopener">linkedin.com/in/kairos-pérez ↗</a></div>
+          <div class="dato"><span>Ubicación</span><span>Ciudad de Panamá, Panamá</span></div>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <!-- ✏️ CAMBIA: tu nombre -->
-    <p>© <span id="anio">2026</span> Alex Rivera · The Fifth Star · Programa ¡Supérate!</p>
-    <p class="lema">From learning to professional excellence.</p>
+    <p>© <span id="anio">2026</span> Kairos Pérez · The Fifth Star · Programa ¡Supérate! JUPÁ</p>
+    <p class="lema">Conectando ciencia, análisis de datos e innovación sostenible.</p>
   </footer>
 
   <script src="js/main.js"></script>
