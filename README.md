@@ -46,8 +46,6 @@
 
 #
 
-# 
-
 # \## Autor
 
 # Kairos Pérez · Programa ¡Supérate! JUPÁ · 2026
